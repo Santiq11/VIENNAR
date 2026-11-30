@@ -143,3 +143,8 @@ Todos estos archivos están guardados tanto en tu computadora como subidos a tu 
   * **Despacho:** Etiqueta PDF de Correo Argentino (Envío Nube) pegada con cinta transparente ancha en el frente del sobre → entregar en sucursal (ya está paga).
   * **Gramera recomendada:** Balanza gramera digital de bolsillo `0,01g a 500g` con botón TARA (~\$7.000–\$15.000 ARS en ML).
   * **Impresora:** No comprar antes de validar ventas (para no consumir el capital de \$300 USD). Al escalar (>10–15 ventas), optar por térmica `100×150 mm` (ej. **Xprinter XP-420B** USB/Bluetooth, ~\$237k ARS) solo para etiquetas de envío; mantener vinilo mate de gráfica para las etiquetas `6×7 cm` de marca.
+* **🔍 Investigaciones Meta Ad Library & Estrategia Creativa (30/11/2026):**
+  * **Infoproductos/eBooks:** 0 casos exitosos vendiendo eBook de Ashwagandha sin físico en 5 países (AR, MX, CO, ES, US). El eBook funciona solo como bonus de pack o Order Bump.
+  * **Competencia AR vs. US:** Espacio vacío total en Argentina para *"mate + estrés/ansiedad"* (competidores locales usan catálogo frío o goteros con alcohol más caros).
+  * **Reglas finales de copy:** Usar siempre **`sobre`** (nunca *Doypack*), **`1 gramo en tu mate`** (sin *1/3 cdita* en copy principal) y **`30 gramos`** (sin *30 mates* en anuncios).
+  * **Estructura Meta Ads (Andromeda):** 1 Campaña de Ventas → 1 Conjunto abierto (AR) → 4–5 Anuncios con pluralidad creativa real. Ver guiones completos en [`ESTRATEGIA_CREATIVOS_META_ADS_VIENNAR.md`](file:///home/antigravity/Santiq11/VIENNAR/ESTRATEGIA_CREATIVOS_META_ADS_VIENNAR.md).
