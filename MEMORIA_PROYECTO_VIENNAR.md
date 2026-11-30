@@ -137,3 +137,9 @@ Todos estos archivos están guardados tanto en tu computadora como subidos a tu 
   * **Meta Ads:** Público abierto (el creativo segmenta). Incluir un ángulo dedicado específicamente a **mujeres de 30 a 65 años** (segmento principal de compra en e-commerce), además de estudio/rendimiento, estrés laboral y sueño.
   * **Herramientas definidas:** **Microsoft Clarity** (gratis, obligatorio en Tiendanube para medir scroll y grabaciones), **Meta Ad Library** (gratis en lugar de Foreplay pago) y **Email Marketing (Klaviyo / flujo de reposición al día 25)** + pop-up con incentivo real.
   * **Dropshipping descartado como modelo principal:** Fungishop deja apenas 5%–16% neto en 1 sobre y rompe marca; Natural Whey 500g propio mantiene 41%–49% neto.
+* **📦 Flujo Simplificado de Packaging y Envío (Sin Cajas):**
+  * **Envase producto:** Doypack negro mate lisa `10×15 cm` (packs chicos de 25–50 u. en ML, ej. ABC Empaques; descartadas las personalizadas por mínimo de 300 u. / ~\$172k–\$191k ARS) + 1 sticker `6×7 cm` en vinilo/OPP mate al frente + termosellado opcional arriba del zipper.
+  * **Embalaje de envío:** Sobre/bolsa e-commerce con burbuja interna y cierre autoadhesivo de **`18×25 cm` o `20×25 cm`** (sin cajas ni relleno).
+  * **Despacho:** Etiqueta PDF de Correo Argentino (Envío Nube) pegada con cinta transparente ancha en el frente del sobre → entregar en sucursal (ya está paga).
+  * **Gramera recomendada:** Balanza gramera digital de bolsillo `0,01g a 500g` con botón TARA (~\$7.000–\$15.000 ARS en ML).
+  * **Impresora:** No comprar antes de validar ventas (para no consumir el capital de \$300 USD). Al escalar (>10–15 ventas), optar por térmica `100×150 mm` (ej. **Xprinter XP-420B** USB/Bluetooth, ~\$237k ARS) solo para etiquetas de envío; mantener vinilo mate de gráfica para las etiquetas `6×7 cm` de marca.
